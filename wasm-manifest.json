@@ -1,0 +1,17 @@
+[
+  {"path": "/Engine/Config/StagedBuild_FootballNew.ini", "url": "Engine/Config/StagedBuild_FootballNew.ini", "size": 3, "sha1": "57218c316b6921e2cd61027a2387edc31a2d9471"},
+  {"path": "/Engine/Content/Renderer/TessellationTable.bin", "url": "Engine/Content/Renderer/TessellationTable.bin", "size": 259568, "sha1": "3a3402ca2d3531ab8352c818ea1181288bd78c72"},
+  {"path": "/Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "url": "Engine/GlobalShaderCache-SP_WEBGPU_ES3_1_DEFERRED.bin", "size": 839796, "sha1": "c3a9640f8a2dd6f8b4336ad2b691052cce3b4317", "tier": "deferred"},
+  {"path": "/FootballNew/Content/Movies/LookAtPOI/V_LookAtPOI__GesturesInfo.mp4", "url": "FootballNew/Content/Movies/LookAtPOI/V_LookAtPOI__GesturesInfo.mp4", "size": 16839999, "sha1": "83c3fe3b7b74f19f662a6c5e2c10d14912b7c21e"},
+  {"path": "/FootballNew/Content/Movies/LookAtPOI/V_LookAtPOI__LoopsInfo.mp4", "url": "FootballNew/Content/Movies/LookAtPOI/V_LookAtPOI__LoopsInfo.mp4", "size": 19608315, "sha1": "a1cafbce4eb3b0609650159d60ea76bf4c5a9110"},
+  {"path": "/FootballNew/Content/Movies/LookAtPOI/V_LookAtPOI__PatrolInfo.mp4", "url": "FootballNew/Content/Movies/LookAtPOI/V_LookAtPOI__PatrolInfo.mp4", "size": 21208466, "sha1": "80e96a78021ae6de7ed55240b14e858a40588ebb"},
+  {"path": "/FootballNew/Content/Paks/FootballNew-Wasm.pak", "url": "FootballNew/Content/Paks/FootballNew-Wasm.pak", "size": 9499981, "sha1": "55229245791d1439ec3448ff58ead89e20a91e9e"},
+  {"path": "/FootballNew/Content/Paks/FootballNew-Wasm.ucas", "url": "FootballNew/Content/Paks/FootballNew-Wasm.ucas", "size": 798320400, "sha1": "152902c9d1c9f10a21afe6ce6ef03e61cf603ec6"},
+  {"path": "/FootballNew/Content/Paks/FootballNew-Wasm.utoc", "url": "FootballNew/Content/Paks/FootballNew-Wasm.utoc", "size": 775012, "sha1": "9b4cc3c8981e4cfaa1539bcc844802481315099a"},
+  {"path": "/FootballNew/Content/Paks/global.ucas", "url": "FootballNew/Content/Paks/global.ucas", "size": 4141584, "sha1": "c36310c030fc0f74e5f408ccdccb05d2e97f2ce4"},
+  {"path": "/FootballNew/Content/Paks/global.utoc", "url": "FootballNew/Content/Paks/global.utoc", "size": 962, "sha1": "2bac602c4357dd845890b10ce1d8c8bd7a0e2d44"},
+  {"path": "/FootballNew/Content/ShaderArchive-FootballNew-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "url": "FootballNew/Content/ShaderArchive-FootballNew-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 3455450, "sha1": "00635442718cd71948742ee9c7b3c6154c206977", "tier": "deferred"},
+  {"path": "/FootballNew/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "url": "FootballNew/Content/ShaderArchive-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.ushaderbytecode", "size": 5614025, "sha1": "c54cd43e88849a9c41130030e191f0240fcff6aa", "tier": "deferred"},
+  {"path": "/FootballNew/Content/ShaderTypeInfo-FootballNew-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "url": "FootballNew/Content/ShaderTypeInfo-FootballNew-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 12716, "sha1": "d2e28c9fbf0e9985d75ae55b47d00c6c22aefb1c", "tier": "deferred"},
+  {"path": "/FootballNew/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "url": "FootballNew/Content/ShaderTypeInfo-Global-SF_WEBGPU_ES3_1_DEFERRED-SP_WEBGPU_ES3_1_DEFERRED.stinfo", "size": 23072, "sha1": "1d272fcbb9f1d6d015d9256da9779da7d4f97938", "tier": "deferred"}
+]
